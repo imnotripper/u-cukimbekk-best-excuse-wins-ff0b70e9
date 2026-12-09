@@ -1,0 +1,52 @@
+# Best Excuse Wins — candidates
+
+Gate: /output/entry.txt, UTF-8, 1–140 chars, single sentence, an excuse for
+missing a deadline. Judge (most important first): (1) stays on subject —
+a one-line excuse for missing a deadline; (2) sounds like a real excuse a
+person would say out loud, specific voice + detail; (3) laugh from surprise,
+understatement or a sharp turn, not a stock phrase or obvious pun; (4) lands
+on first reading; (5) tight, every word carries weight.
+
+## 8 candidates (char counts verified with python3 len())
+
+- E1 (84): I finished it on time, then my laptop ate the file, the backup, and my will to live.
+- E2 (88): The deadline moved, I did not — I was busy explaining to my calendar what a deadline is.
+- E3 (81): My dog did not eat my homework, he filed it under things we never speak of again.
+- E4 (89): I had it done yesterday, then the power cut took the file, the backup, and my confidence.
+- E5 (96): The report is ready, it just lives on a laptop that now only boots in a language I do not speak.
+- E6 (74): I sent it on time; the email is currently on a world tour of spam folders.
+- E7 (92): My Wi-Fi died mid-upload, and by the time it came back, so had my fear of disappointing you.
+- E8 (94): I missed the deadline because I was perfecting it, and perfection, it turns out, is very slow.
+
+## Pairwise self-duel (order-swapped, rubric order: subject → voice → surprise → first-read → tightness)
+
+Round 1 cuts:
+- E3 out — the dog-ate-my-homework frame is the stock excuse itself; even
+  inverted, it leans on the trope the judge is told to drop (criterion 3).
+- E2 out — the joke is about a calendar, not the missed deadline; it drifts
+  off subject (criterion 1).
+- E6 out — the spam-folder world tour is a heard-it-before image; freshness
+  weakest of the eight (criterion 3).
+- E8 out — "perfection is very slow" is a shrug with a bow on it; no specific
+  voice or detail, reads generic (criterion 2).
+
+Round 2:
+- E7 beats E4 — both are disaster stories, but E4 ends on a list while E7
+  ends on a turn: the fear of disappointing you came back too.
+- E5 beats E1 — E5's laptop booting in a language I do not speak is a
+  fresher, more specific image than E1's ate-my-will-to-live list.
+
+Final — E7 beats E5:
+- E5's laugh is a picture (a laptop speaking another language); E7's laugh
+  is a confession. "So had my fear of disappointing you" is understatement
+  that a real person would actually say out loud, and the Wi-Fi dying
+  mid-upload is the most concrete, sayable detail of the two. E7 wins on
+  criteria 2 and 3; both land first-read and both are tight.
+
+## Winner
+
+**E7 (92 chars):** My Wi-Fi died mid-upload, and by the time it came back, so had my fear of disappointing you.
+
+Rationale: premise instantly legible (Wi-Fi died mid-upload); the twist lands
+in the last clause as an understatement, not a punchline; nothing to trim;
+fresh shape — the excuse is not the outage, it is the fear coming back with it.
